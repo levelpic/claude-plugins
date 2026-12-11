@@ -1,0 +1,18 @@
+{
+  "name": "levelpic-dlocal-go",
+  "version": "1.0.0",
+  "description": "Guía paso a paso para que un fotógrafo de Argentina conecte su cuenta de dLocal Go con levelpic y sus compradores le paguen con tarjeta.",
+  "author": {
+    "name": "levelpic",
+    "url": "https://levelpic.com"
+  },
+  "homepage": "https://levelpic.com",
+  "repository": "https://github.com/levelpic/claude-plugins",
+  "keywords": [
+    "levelpic",
+    "dlocal-go",
+    "pagos",
+    "fotografia",
+    "argentina"
+  ]
+}

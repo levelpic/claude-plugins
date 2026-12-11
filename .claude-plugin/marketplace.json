@@ -1,0 +1,24 @@
+{
+  "name": "levelpic",
+  "owner": {
+    "name": "levelpic",
+    "url": "https://levelpic.com"
+  },
+  "metadata": {
+    "description": "Plugins de levelpic para Claude, para fotógrafos que venden en levelpic."
+  },
+  "plugins": [
+    {
+      "name": "levelpic-dlocal-go",
+      "source": "./plugins/levelpic-dlocal-go",
+      "description": "Guía paso a paso para que un fotógrafo de Argentina conecte su cuenta de dLocal Go con levelpic y sus compradores le paguen con tarjeta.",
+      "version": "1.0.0",
+      "author": {
+        "name": "levelpic",
+        "url": "https://levelpic.com"
+      },
+      "homepage": "https://levelpic.com",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# Paso 7 de 8. Aceptá la invitación de levelpic
+
+Textos de la guía de levelpic en Studio. La guía le habla al fotógrafo como levelpic (escribinos, te avisamos): vos decí escribile a levelpic y levelpic te avisa. En negrita, las palabras exactas de la pantalla.
+
+**Parte de la guía:** Conectá las dos cuentas, unos 5 minutos en total.
+
+**Para qué:** La invitación está en **Split Payments**, la sección de dLocal Go donde se conectan las cuentas.
+
+## Qué tiene que hacer
+
+1. En Cobros, tocá **Abrir dLocal Go**. Te lleva directo a **Split Payments**.
+2. En la fila **SOY VENDEDOR**, tocá los tres puntos y elegí **Manejar colaboración**.
+3. Tildá las dos casillas.
+4. Tocá **ACEPTAR COLABORACIÓN**.
+
+## Cuidado
+
+- **Si el botón no hace nada, falta una casilla.** **ACEPTAR COLABORACIÓN** funciona solo con las dos casillas tildadas. La casilla que falta se pone roja.
+- **No toques estos dos botones.** **Invitar a colaborar** crea otra invitación. **Rechazar colaboración** rechaza la de levelpic. Si tocaste uno, escribinos.
+
+## Antes de aceptar, revisá
+
+- El nombre empieza con LP- y es el mismo que ves en Cobros.
+- La fila dice **SOY VENDEDOR**: vos sos el vendedor.
+- La comisión de levelpic es la misma que ves en Cobros.
+
+Si ves dos invitaciones de levelpic, o un dato no coincide con Cobros, no aceptes ninguna. Escribinos.
+
+Tenés 14 días para aceptarla.
+
+## Las dos casillas
+
+En **Manejar colaboración**, dLocal Go muestra **Nombre**, **Recibir comisiones de las ventas** (**Sí**) y **Porcentaje de las comisiones (%)**. Abajo están las dos casillas, con estos textos:
+
+1. **Acepto la propuesta de colaboración.**
+2. **Entiendo que el vendedor será responsable de gestionar reembolsos y contracargos, mientras que el colaborador se encargará de la integración.**
+
+Abajo de todo están **Rechazar colaboración** y **ACEPTAR COLABORACIÓN**.
+
+## Cómo sabe que funcionó
+
+Listo: la fila pasa de "Pendiente" a "Activo". Si no cambia, escribinos.
+
+## Link
+
+Split Payments en dLocal Go: https://dashboard.dlocalgo.com/split-payments
+
+## Capturas de dLocal Go
+
+Este paso no tiene captura de dLocal Go. Guialo solo con las palabras de este archivo y no describas pantallas que no están acá.
+
+## Notas para vos
+
+- Guialo en estos 4 mensajes, uno por vez.
+- Mensaje 1, cuando va a entrar a Split Payments: el camino (Conexiones, Split Payments) y que no toque Invitar a colaborar. Avisale esto antes de que busque la fila.
+- Mensaje 2, cuando ve la fila: qué revisar antes de aceptar y, en el mismo mensaje, que toque los tres puntos de esa fila y elija Manejar colaboración.
+- Mensaje 3, cuando está en Manejar colaboración: en el mismo mensaje, que tilde las dos casillas y toque ACEPTAR COLABORACIÓN, que una casilla en rojo es una casilla sin tildar, y que no toque Rechazar colaboración. Tildar y aceptar es un solo paso: no los separes.
+- Mensaje 4, cuando la acepta: cómo sabe que funcionó, y el paso 8.
+- Rechazar colaboración rechaza la invitación sin pedir confirmación.
+- Si tildó las dos casillas, tocó ACEPTAR COLABORACIÓN y la página no cambia, que le escriba a levelpic: puede ser que dLocal Go todavía esté revisando su cuenta.
