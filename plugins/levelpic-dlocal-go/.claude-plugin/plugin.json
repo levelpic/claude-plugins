@@ -8,6 +8,7 @@
   },
   "homepage": "https://levelpic.com",
   "repository": "https://github.com/levelpic/claude-plugins",
+  "license": "CC-BY-4.0",
   "keywords": [
     "levelpic",
     "dlocal-go",

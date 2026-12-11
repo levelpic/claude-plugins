@@ -120,4 +120,5 @@ Este paso no tiene captura de dLocal Go. Guialo solo con las palabras de este ar
 
 - En su panel de dLocal Go, el PASO 2 se habilita recién cuando guarda el PASO 1 (paso 4).
 - Que tenga los 4 documentos a mano antes de empezar. Están más abajo, con lo que sirve y lo que no.
+- Cuando nombres los 4 documentos, decí el formato de cada uno como está más abajo: el DNI en dos fotos, frente y dorso; los otros tres en PDF.
 - No hace falta esperar la aprobación de dLocal Go para seguir: puede pedir la invitación (paso 6) mientras dLocal Go revisa su cuenta.

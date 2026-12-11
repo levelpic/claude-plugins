@@ -2,13 +2,10 @@
 
 Las palabras que dLocal Go le muestra a una cuenta de Argentina, en español, en dashboard.dlocalgo.com. Escribilas igual, con las mismas mayúsculas. Si el fotógrafo ve otras palabras, pedile que te cuente qué ve o que te envíe una captura, y no adivines.
 
-- Inicio
-- Cobrar
-- Pagar
-- Movimientos
-- Conexiones
-- Mi negocio
-- Perfil
+El menú, en este orden: Inicio, Configuración de cuenta, Cobrar, Pagar, Movimientos, Conexiones, Mi negocio y Perfil. **Split Payments** está en **Conexiones**.
+
+Las otras palabras:
+
 - Split Payments
 - Gestioná pagos compartidos automáticamente para negocios colaborativos.
 - Dividí tus cobros automáticamente
@@ -16,7 +13,7 @@ Las palabras que dLocal Go le muestra a una cuenta de Argentina, en español, en
 - Invitar a colaborar
 - Tipo
 - Nombre
-- Comisión
+- Comisión Colaborador Fijo
 - Status
 - SOY VENDEDOR
 - Pendiente
@@ -28,7 +25,7 @@ Las palabras que dLocal Go le muestra a una cuenta de Argentina, en español, en
 - Porcentaje de las comisiones (%)
 - Acepto la propuesta de colaboración.
 - Entiendo que el vendedor será responsable de gestionar reembolsos y contracargos, mientras que el colaborador se encargará de la integración.
-- Rechazar colaboración
+- RECHAZAR COLABORACIÓN
 - ACEPTAR COLABORACIÓN
 - País de origen de su negocio
 - Argentina

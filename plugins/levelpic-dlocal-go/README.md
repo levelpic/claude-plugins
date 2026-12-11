@@ -14,3 +14,5 @@ El asistente guía los 8 pasos de la guía de levelpic en Studio, uno por vez: l
 Después escribí, por ejemplo: "Quiero conectar dLocal Go con levelpic".
 
 Es de [levelpic](https://levelpic.com). Si ves un error, escribí a hola@levelpic.com.
+
+El texto es de levelpic y tiene licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) (ver LICENSE). Las capturas de dLocal Go son de dLocal.

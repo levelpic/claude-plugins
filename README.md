@@ -20,3 +20,7 @@ Después escribí, por ejemplo: "Quiero conectar dLocal Go con levelpic".
 ## Cómo se actualiza
 
 levelpic genera estos archivos desde la misma fuente que la guía de Studio, así que el plugin y la guía siempre dicen lo mismo. No los edites a mano: los cambios se pierden en la próxima versión. Para avisar un error, escribí a hola@levelpic.com.
+
+## Licencia
+
+El texto es de levelpic y tiene licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) (ver LICENSE). Las capturas de dLocal Go son de dLocal.
