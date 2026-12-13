@@ -1,0 +1,20 @@
+{
+  "name": "levelpic",
+  "version": "1.1.0",
+  "description": "El asistente de levelpic para fotógrafos. Hoy te guía paso a paso para conectar tu cuenta de dLocal Go con levelpic y cobrar con tarjeta. Más adelante va a ayudarte con otras tareas de levelpic.",
+  "author": {
+    "name": "levelpic",
+    "url": "https://levelpic.com"
+  },
+  "homepage": "https://levelpic.com",
+  "repository": "https://github.com/levelpic/claude-plugins",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "levelpic",
+    "fotografia",
+    "fotografos",
+    "dlocal-go",
+    "pagos",
+    "argentina"
+  ]
+}

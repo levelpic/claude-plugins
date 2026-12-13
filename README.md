@@ -1,25 +1,29 @@
 # Plugins de levelpic para Claude
 
-Plugins de [levelpic](https://levelpic.com) para Claude, para fotógrafos que venden las fotos de sus eventos en levelpic.
+El asistente de [levelpic](https://levelpic.com) en Claude, para fotógrafos que venden las fotos de sus eventos en levelpic.
 
-## levelpic-dlocal-go
+## levelpic
 
-Guía paso a paso para que un fotógrafo de Argentina conecte su cuenta de dLocal Go con levelpic y sus compradores le paguen con tarjeta. Versión 1.0.0, del 11 de diciembre de 2026.
+El asistente de levelpic para fotógrafos. Hoy te guía paso a paso para conectar tu cuenta de dLocal Go con levelpic y cobrar con tarjeta. Más adelante va a ayudarte con otras tareas de levelpic. Versión 1.1.0.
 
-El asistente guía los 8 pasos de la guía de levelpic en Studio, uno por vez: los datos legales y el link de tu perfil en levelpic, la cuenta de dLocal Go, y la invitación de levelpic en Split Payments. Usa las palabras exactas de cada pantalla y capturas reales de dLocal Go. Nunca te pide contraseñas, códigos ni documentos.
+El asistente usa las palabras exactas de cada pantalla y nunca te pide contraseñas, códigos ni documentos.
+
+### Lo que sabe hacer
+
+- **conectar-dlocal-go** (versión 1.1.0, del 13 de diciembre de 2026): Guía de levelpic para conectar dLocal Go y cobrar con tarjeta: la cuenta, la invitación en Split Payments y los mensajes de Cobros. Para fotógrafos de Argentina.
 
 ### Instalarlo en Claude Code
 
 ```
 /plugin marketplace add levelpic/claude-plugins
-/plugin install levelpic-dlocal-go@levelpic
+/plugin install levelpic@levelpic
 ```
 
 Después escribí, por ejemplo: "Quiero conectar dLocal Go con levelpic".
 
 ## Cómo se actualiza
 
-levelpic genera estos archivos desde la misma fuente que la guía de Studio, así que el plugin y la guía siempre dicen lo mismo. No los edites a mano: los cambios se pierden en la próxima versión. Para avisar un error, escribí a hola@levelpic.com.
+levelpic genera estos archivos desde la misma fuente que sus guías de Studio, así que el plugin y las guías siempre dicen lo mismo. No los edites a mano: los cambios se pierden en la próxima versión. Para avisar un error, escribí a hola@levelpic.com.
 
 ## Licencia
 

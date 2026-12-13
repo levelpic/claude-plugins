@@ -52,7 +52,7 @@ Capturas reales de una cuenta de prueba de levelpic, sin datos cargados. Las mar
 - assets/accept-row-2026-12.png (pantalla de dLocal Go, diciembre 2026): La tabla de Split Payments de dLocal Go en un celular, al principio de la fila. El nombre empieza con LP-. Está marcado SOY VENDEDOR. Acciones marcadas: 2.
 - assets/accept-row-end-2026-12.png (pantalla de dLocal Go, diciembre 2026): La misma fila, deslizada hacia la izquierda: la comisión y el Status Pendiente. Están marcados los tres puntos. Acciones marcadas: 2.
 - assets/accept-menu-2026-12.png (pantalla de dLocal Go, diciembre 2026): El menú de los tres puntos, con Información de la colaboración y Manejar colaboración. Está marcado Manejar colaboración. Acciones marcadas: 2.
-- assets/accept-manage-2026-12.png (pantalla de dLocal Go, diciembre 2026): El final de Manejar colaboración en un celular: la comisión, las dos casillas sin tildar y los botones RECHAZAR COLABORACIÓN y ACEPTAR COLABORACIÓN. Están marcadas las dos casillas y ACEPTAR COLABORACIÓN. Acciones marcadas: 3, 4.
+- assets/accept-manage-2026-12.png (pantalla de dLocal Go en el celular, diciembre 2026): El final de Manejar colaboración en un celular: la comisión y las dos casillas sin tildar. Están marcadas las dos casillas. Acciones marcadas: 3. Palabras exactas: **Acepto la propuesta de colaboración.** (casilla; acción 3); **Entiendo que el vendedor será responsable de gestionar reembolsos y contracargos, mientras que el colaborador se encargará de la integración.** (casilla; acción 3); **ACEPTAR COLABORACIÓN** (botón, debajo de las casillas; acción 4).
 
 ## Notas para vos
 
