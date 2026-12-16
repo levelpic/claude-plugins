@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "levelpic": {
+      "type": "http",
+      "url": "https://levelpic.com/api/mcp"
+    }
+  }
+}

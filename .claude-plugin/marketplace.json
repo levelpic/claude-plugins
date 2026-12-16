@@ -5,14 +5,15 @@
     "url": "https://levelpic.com"
   },
   "metadata": {
-    "description": "El asistente de levelpic en Claude, para fotógrafos que venden en levelpic."
+    "description": "El asistente de levelpic para fotógrafos. Con tu permiso, ve en qué paso estás en Cobros y te guía para conectar dLocal Go y cobrar con tarjeta. Más adelante va a ayudarte con otras tareas de levelpic."
   },
   "plugins": [
     {
       "name": "levelpic",
+      "displayName": "levelpic",
       "source": "./plugins/levelpic",
-      "description": "El asistente de levelpic para fotógrafos. Hoy te guía paso a paso para conectar tu cuenta de dLocal Go con levelpic y cobrar con tarjeta. Más adelante va a ayudarte con otras tareas de levelpic.",
-      "version": "1.1.0",
+      "description": "El asistente de levelpic para fotógrafos. Con tu permiso, ve en qué paso estás en Cobros y te guía para conectar dLocal Go y cobrar con tarjeta. Más adelante va a ayudarte con otras tareas de levelpic.",
+      "version": "1.2.0",
       "author": {
         "name": "levelpic",
         "url": "https://levelpic.com"
