@@ -8,7 +8,7 @@ El asistente de levelpic para fotógrafos. Con tu permiso, ve en qué paso está
 
 ### Cómo se usa
 
-En claude.ai, agregá este repositorio como mercado (`levelpic/claude-plugins`) y después el plugin `levelpic`. El plugin trae el conector de levelpic: conectalo desde la página del plugin y entrá con tu cuenta de fotógrafo de levelpic. Desde ese momento, el asistente ve en qué paso estás en Cobros, en la web, en la computadora y en el celular. En Claude Code, el conector todavía no funciona.
+Para integrar levelpic con Claude, en claude.ai sumá este repositorio como mercado (`levelpic/claude-plugins`) y después instalá el plugin `levelpic`. El plugin trae el conector de levelpic: conectalo desde la página del plugin y entrá con tu cuenta de fotógrafo de levelpic. Desde ese momento, el asistente ve en qué paso estás en Cobros, en la web, en la computadora y en el celular. En Claude Code, el conector todavía no funciona.
 
 ## Cómo se actualiza
 
